@@ -1,6 +1,6 @@
 ---
 title: Directivas
-nav_order: 3
+nav_order: 4
 ---
 
 # Directivas y variables
@@ -11,8 +11,8 @@ Cuando usamos variables reactivas como `ref()` debemos tener en cuenta que no po
 En la parte del `<template>` sí podemos acceder a su valor directamente sin usar `.value`.
 
 ## Interpolar texto
-La forma más básica de enlazar datos es usando la sintaxis de interpolación de texto (llamada "Mustache" por las llaves `{{ }}`):
-
+La forma más básica de enlazar datos es usando la sintaxis de interpolación de texto (llamada "Mustache" por las llaves `{{"{{"}} }}`):
+{% raw %}
 ```vue
 <template>
   <p>Mensaje: {{ mensaje }}</p>
@@ -26,9 +26,11 @@ const numero = 5;
 const edad = 20;
 </script>
 ```
+{% endraw %}
 
 ## Ejemplo de uso de `ref()`
 
+{% raw %}
 ```vue
 <script setup>
 import { ref } from "vue";
@@ -50,3 +52,4 @@ p {
 }
 </style>
 ```
+{% endraw %}

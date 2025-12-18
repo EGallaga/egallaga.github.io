@@ -37,7 +37,8 @@ import { ref } from 'vue';
 const htmlEnBruto = ref('<span style="color: red">Texto en rojo</span>');
 </script>
 ```
-{: .warning-title}
+
+{: .caution-title}
 > Atención
 > 
 > Es peligroso usar esta directiva y dejar al usuario que introduzca el código que quiera. Se podría dar el caso de introducri codigo malicioso en formato HTML
@@ -60,8 +61,9 @@ const urlImagen = '/ruta/a/imagen.jpg';
 const textoAlternativo = 'Descripción de la imagen';
 </script>
 ```
+
 {: .note-title}
-> Nota
+>Nota: 
 > 
 > Con la directiva `v-bind`, podemos pasar el valor de una variable a un atributo de una etiqueta HTML.
 > 
@@ -98,15 +100,14 @@ input {
 ```
 
 ## Resumen
-
+{% raw %}
 | Concepto      | Sintaxis            | Ejemplo |
 |:--------------|:--------------------|:--------|
 | mostrar texto | `v-text` // `{{ }}` | `<p v-text="nombre">` |
 | mostrar HTML  | `v-html`   | `<div v-html="htmlEnBruto"></div>`   |
 | Binding de atributo   | `v-bind:` // `:atributo`  | `<img :src='imageUrl'>`   |
 | Binding bidireccional | `v-model` | `<input v-model='name'>`  |
-
-
+{% endraw %}
 
 
 

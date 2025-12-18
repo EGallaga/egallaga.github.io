@@ -10,9 +10,11 @@ Para crear un componente llamado `MyComponent.vue`, basta con crear el archivo d
 
 Los nombres de los componentes deben empezar en mayúsculas y usar PascalCase (Todas las palabras del nombre empiezan en mayúsculas).
 
-```
-src/components/MyComponent.vue
-```
+{: .info-title}
+> Ruta  
+>
+>src/components/MyComponent.vue
+
 ## Contenido del componente
 ```vue
 <script setup>
@@ -33,12 +35,12 @@ p {
 }
 </style>
 ```
-{: .note-title}
-> Nota
-> 
-> En este ejemplo se usa `ref()` para crear una variable reactiva, esto lo veremos más adelante.
 
----
+{: .note-title}
+>Nota
+> 
+>En este ejemplo se usa `ref()` para crear una variable reactiva, esto lo veremos más adelante.
+
 
 ## Uso de un componente dentro de otro
 Una vez creado, podemos importar y usar el componente dentro de `App.vue` u otros componentes.

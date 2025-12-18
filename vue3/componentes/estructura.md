@@ -34,7 +34,7 @@ h1 {
 - `script setup`: Define la lógica del componente utilizando Composition API.
 - `style scoped`: Añade estilos locales, aplicables solo al componente.
 
-{: .note}
+{: .note-title}
 >Nota: 
 >
 >Si no añadimos el atributo `scoped` en la etiquta `style` los estilos serán aplicables a todos los componentes del proyecto.

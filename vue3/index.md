@@ -11,5 +11,12 @@ permalink: /vue3
 ![Vue3](./assets/img/logo.png)
 
 
-1. [Introduccion](introduccion.md)
-2. [Componentes](./componentes/)
+1. [Introduccion]
+
+2. [Componentes]
+
+3. [Directivas]
+
+[Introduccion]: {% link vue3/introduccion.md %}
+[Componentes]: {% link vue3/componentes/index.md %}
+[Directivas]: {% link vue3/directivas/index.md %}

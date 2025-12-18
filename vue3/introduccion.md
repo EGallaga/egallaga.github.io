@@ -4,9 +4,11 @@ nav_order: 2
 ---
 
 # Introduccion a Vue3
-[volver](index.md)
+{: .no_toc }
 
 ## Indice
+{: .no_toc}
+- TOC
 {:toc}
 
 ## 1. ¿Que es Vue.js?
