@@ -5,8 +5,8 @@ layout: home
 
 # VUE3 apunteak
 
-![Vue3](./img/logo.png)
+![Vue3](./assets/img/logo.png)
 
 
-1. [Introduccion](./01-Introduccion.md)
-2. [Componentes](./Componentes/index.md)
+1. [Introduccion](01-Introduccion.md)
+2. [Componentes](./componentes/index.md)

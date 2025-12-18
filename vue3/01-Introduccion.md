@@ -1,6 +1,5 @@
 ---
 title: Introduccion
-parent: README.md
 layout: page
 nav_order:1
 ---
