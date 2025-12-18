@@ -1,11 +1,13 @@
 ---
 title: Introduccion
-layout: page
-nav_order:1
+nav_order:2
 ---
 
 # Introduccion a Vue3
-[volver](./README.md)
+[volver](index.md)
+
+## Indice
+{:toc}
 
 ## 1. ¿Que es Vue.js?
 Vue es un framework progrsivo para construir interfaces de usuario. Vue está diseñado desde cero para ser adoptable de forma incremental. Destaca por:
