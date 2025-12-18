@@ -1,11 +1,11 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+title: Jue3 JS
+description: Apuntes para realizar una app en VUE3 con composition API.
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
+url: https://egallaga.github.io/vue3/
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  Template Repository: https://vuejs.org/guide/introduction.html
 
 logo: "/vue3/assets/img/logo.png"
 nav_enabled: true
