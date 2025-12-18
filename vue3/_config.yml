@@ -1,0 +1,11 @@
+title: Jue3 JS
+description: Apuntes para realizar una app en VUE3 con composition API.
+theme: just-the-docs
+
+url: https://egallaga.github.io/vue3/
+
+aux_links:
+  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+
+logo: "./assets/img/logo.png"
+nav_enabled: true

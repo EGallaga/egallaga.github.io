@@ -1,6 +1,6 @@
 ---
 title: Vue3 JS
-layout: page
+layout: home
 ---
 
 # VUE3 apunteak
@@ -9,4 +9,4 @@ layout: page
 
 
 1. [Introduccion](./01-Introduccion.md)
-2. [Componentes](./02-Componentes.md)
+2. [Componentes](./Componentes/index.md)
