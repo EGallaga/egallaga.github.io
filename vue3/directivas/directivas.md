@@ -1,7 +1,7 @@
 ---
 title: Interpolacion y directivas
 parent: Directivas
-nav_order:1
+nav_order: 1
 ---
 
 # Interpolación de texto y sus directivas

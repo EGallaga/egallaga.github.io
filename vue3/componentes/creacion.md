@@ -1,7 +1,7 @@
 ---
 title: Creacion componente
 parent: Componentes
-nav_order:2
+nav_order: 2
 ---
 
 # Creacion de un componente

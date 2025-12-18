@@ -1,6 +1,6 @@
 ---
 title: Componentes
-nav_order:2
+nav_order: 2
 ---
 
 # Componentes de Vue3

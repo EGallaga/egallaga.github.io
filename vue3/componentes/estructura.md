@@ -1,7 +1,7 @@
 ---
 title: Estructura
 parent: Componentes
-nav_order:1
+nav_order: 1
 ---
 
 # Estructura de un componente en VUE3
