@@ -1,6 +1,6 @@
 ---
 title: Introduccion
-nav_order:2
+nav_order: 2
 ---
 
 # Introduccion a Vue3
