@@ -8,11 +8,11 @@ nav_order: 1
 
 {:toc}
 
-Además de mostrar un dato directamente mediante `{{ }}`, exiten varias etiquetas con diferentes matices que veremos a continuación.
+Además de mostrar un dato directamente mediante `{{"{{"}} }}`, exiten varias etiquetas con diferentes matices que veremos a continuación.
 
 ## Directiva v-text
 
-Es la alternativa directa a usar `{{ }}`. Podemos usar directamente una varibale o incluir variable y texto plano:
+Es la alternativa directa a usar `{{"{{"}} }}`. Podemos usar directamente una varibale o incluir variable y texto plano:
 ```vue
 <template>
   <p v-text="'Hola ' + nombre"></p>
