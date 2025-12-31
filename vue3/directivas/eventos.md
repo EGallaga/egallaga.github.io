@@ -77,7 +77,7 @@ function saludarConNombre(nombre) {
 </script>
 ```
 
-{ .note}
+{: .note}
 > En el argumento del evento se puede poner o un nombre de función como siempre con argumentos o sin ellos, o una accion a realizar directamente (sumar al contador, o resetear una variable)
 
 ### Modificador de evento

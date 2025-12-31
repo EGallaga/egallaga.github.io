@@ -66,8 +66,8 @@ Si no se accede a la variable ahora, no se va a actulizar. Solo se actualiza cua
 
 ## Recursos
 
-[Documentación oficial de Propiedades Computadas][DocVue]
-[Guía de Reactividad en Profundidad][GuiaVue]
+- [Documentación oficial de Propiedades Computadas][DocVue]
+- [Guía de Reactividad en Profundidad][GuiaVue]
 
 [DocVue]: https://vuejs.org/guide/essentials/computed.html
 [GuiaVue]: https://vuejs.org/guide/extras/reactivity-in-depth.html

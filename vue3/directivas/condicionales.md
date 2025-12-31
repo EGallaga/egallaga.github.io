@@ -94,7 +94,7 @@ const usuario = {
 En este ejemplo: `valor`: contiene el valor de cada propiedad; `clave`: contiene el nombre de la propiedad; `index`: contiene el índice de la iteración actual
 
 {: .note-title}
-> Info
+> Nota
 >
 >Cuando usamos `v-for`es importante dar un valor adecuado a la propiedad `key`, ya que esta propiedad es la que lleva el control de cada elemento de la lista. El valor de key debe de ser único para cada elemento (identificador, nombre de atributo, indice, ...)
 

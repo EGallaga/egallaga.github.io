@@ -12,7 +12,7 @@ nav_order: 5
 
 Los observadores o `watchers` permiten ejecutar una función personalizada cada vez que cambia una varibale reactiva concreta.
 
-## Watch (ObservadoreS)
+## Watch (Observadores)
 
 Es el ejemplo básico de un observador: se observa una variable reactiva y cuando cambia se ejecuta una función. A esta función puede recibir dos argumentos: el valor nuevo de la varibale y el valor antiguo de la variable.
 
