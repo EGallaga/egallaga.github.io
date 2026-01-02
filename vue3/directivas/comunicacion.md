@@ -6,6 +6,7 @@ nav_order: 7
 
 # Comunicación entre componentes
 
+- TOC
 {:toc}
 
 # Introducción

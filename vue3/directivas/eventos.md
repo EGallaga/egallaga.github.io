@@ -6,6 +6,7 @@ nav_order: 3
 
 # Eventos en Vue3
 
+- TOC
 {:toc}
 
 ## Conceptos básicos

@@ -6,6 +6,7 @@ nav_order: 6
 
 # Formularios y sus inputs
 
+- TOC
 {:toc}
 
 ## Introducción

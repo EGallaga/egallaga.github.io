@@ -63,7 +63,7 @@ const userId = route.params.id;
 </template>
 ```
 
-{: .warning}
+{: .warning-title}
 > Ojo
 > 
 > No confundir `useRoute` con `useRouter`

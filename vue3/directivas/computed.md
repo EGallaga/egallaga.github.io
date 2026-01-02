@@ -6,6 +6,7 @@ nav_order: 4
 
 # Propiedades computadas
 
+- TOC
 {:toc}
 
 ## Introducción

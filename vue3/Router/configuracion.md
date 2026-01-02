@@ -5,6 +5,8 @@ nav_order: 1
 ---
 
 # Configuración de rutas
+
+- TOC
 {:toc}
 
 ## Archivo de rutas

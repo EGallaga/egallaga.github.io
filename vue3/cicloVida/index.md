@@ -5,6 +5,7 @@ nav_order: 8
 
 # Ciclo de vida de los componentes Vue
 
+- TOC
 {:toc}
 
 ## Introducción
@@ -133,4 +134,3 @@ Usa `beforeUnmount` para limpiar cualquier recurso que pueda causar fugas de mem
 **¿Puedo usar async/await en los hooks del ciclo de vida?**
  Sí, pero ten en cuenta que el ciclo de vida continuará ejecutándose sin esperar a que se resuelva la promesa. Si necesitas esperar a que se complete una operación asíncrona, considera usar `onMounted` de la Composition API o manejar la lógica asíncrona de otra manera.
 
- 
