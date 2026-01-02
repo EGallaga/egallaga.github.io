@@ -1,5 +1,5 @@
 ---
-title: Peticiones HTTP
+title: FetchAPI
 nav_order: 7
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Fetch en un Store
-parent: Peticiones HTTP
+parent: FetchAPI
 nav_order: 2
 ---
 

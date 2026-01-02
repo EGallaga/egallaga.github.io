@@ -1,6 +1,6 @@
 ---
 title: Uso Fetch
-parent: Peticiones HTTP
+parent: FetchAPI
 nav_order: 1
 ---
 
