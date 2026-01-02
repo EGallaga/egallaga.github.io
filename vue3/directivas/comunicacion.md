@@ -6,6 +6,8 @@ nav_order: 7
 
 # Comunicación entre componentes
 
+## Indice
+{: .no_toc}
 - TOC
 {:toc}
 

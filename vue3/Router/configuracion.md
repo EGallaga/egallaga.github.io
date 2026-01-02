@@ -6,6 +6,9 @@ nav_order: 1
 
 # Configuración de rutas
 
+## Indice
+{: .no_toc}
+
 - TOC
 {:toc}
 

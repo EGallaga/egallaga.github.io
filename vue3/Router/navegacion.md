@@ -6,7 +6,6 @@ nav_order: 3
 
 # Navegación programática
 
-
 ## Introducción
 
 Además de usar `<router-link>`, puedes navegar mediante código utilizando el objeto `router` de Vue Router. Esto es especialmente útil cuando necesitas navegar después de ciertas acciones del usuario o condiciones lógicas.

@@ -5,6 +5,8 @@ nav_order: 8
 
 # Ciclo de vida de los componentes Vue
 
+## Indice
+{: .no_toc}
 - TOC
 {:toc}
 

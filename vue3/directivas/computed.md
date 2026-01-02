@@ -6,6 +6,8 @@ nav_order: 4
 
 # Propiedades computadas
 
+## Indice
+{: .no_toc}
 - TOC
 {:toc}
 

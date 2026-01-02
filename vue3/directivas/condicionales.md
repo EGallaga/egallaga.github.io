@@ -6,6 +6,8 @@ nav_order: 2
 
 # Condicionales: v-show, v-if, v-for
 
+## Indice
+{: .no_toc}
 - TOC
 {:toc}
 

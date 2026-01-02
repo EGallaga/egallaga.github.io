@@ -6,6 +6,8 @@ nav_order: 3
 
 # Eventos en Vue3
 
+## Indice
+{: .no_toc}
 - TOC
 {:toc}
 

@@ -6,6 +6,8 @@ nav_order: 6
 
 # Formularios y sus inputs
 
+## Indice
+{: .no_toc}
 - TOC
 {:toc}
 
