@@ -1,5 +1,5 @@
 ---
-title: Propiedades computadas
+title: Observadores
 parent: Directivas
 nav_order: 5
 ---

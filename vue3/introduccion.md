@@ -12,7 +12,7 @@ nav_order: 2
 {:toc}
 
 ## 1. ¿Que es Vue.js?
-Vue es un framework progrsivo para construir interfaces de usuario. Vue está diseñado desde cero para ser adoptable de forma incremental. Destaca por:
+Vue es un framework progresivo para construir interfaces de usuario. Vue está diseñado desde cero para ser adoptable de forma incremental. Destaca por:
 - Simplicidad y curva de aprendizaje suave.
 - Enfoque basado en componentes reutilizables.
 - Reactividad declarativa que actualiza la interfaz automaticamente.
